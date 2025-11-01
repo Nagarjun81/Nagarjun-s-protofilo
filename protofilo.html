@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nagarjun R — Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        :root {
+            --primary: #1e3c72;
+            --accent: #2a5298;
+            --highlight: #fdbb2d;
+            --background: #f6f9fc;
+            --card: #fff;
+            --text: #232323;
+        }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: var(--card);
+            border-radius: 1.25rem;
+            box-shadow: 0 4px 24px rgba(30,60,114,.12);
+        }
+        header {
+            text-align: center;
+            padding-bottom: 2rem;
+            border-bottom: 2px solid var(--primary);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.3rem;
+            color: var(--primary);
+        }
+        header .title {
+            font-size: 1.16rem;
+            margin: .5rem 0;
+            color: var(--accent);
+        }
+        header .location {
+            font-size: 1rem;
+            color: var(--text);
+            margin-bottom: .5rem;
+        }
+        section {
+            margin: 2rem 0;
+        }
+        .section-title {
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-bottom: .5rem;
+            border-bottom: 1.5px solid var(--accent);
+            padding-bottom: .2rem;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+        ul {
+            padding: 0 1rem;
+            margin: .7rem 0;
+        }
+        ul li {
+            margin: .5rem 0;
+            font-size: 1.05rem;
+        }
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .6rem;
+            padding: .5rem 0;
+        }
+        .skills-list li {
+            background: var(--background);
+            border: 2px solid var(--accent);
+            color: var(--primary);
+            border-radius: 1.2rem;
+            padding: .35rem 1.1rem;
+            margin: .2rem 0;
+            font-weight: 500;
+            font-size: 1rem;
+        }
+        .project {
+            background: var(--background);
+            border-left: 4px solid var(--highlight);
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: .7rem;
+        }
+        .project h3 {
+            margin: 0;
+            color: var(--accent);
+        }
+        .project a {
+            color: var(--primary);
+            text-decoration: underline;
+            font-weight: 500;
+        }
+        .cert-list li {
+            margin: .4rem 0;
+        }
+        .profile-card {
+            display: flex;
+            align-items: center;
+            gap: 1.6rem;
+            margin-bottom: 1.5rem;
+        }
+        .profile-photo {
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            background: #ddd;
+            object-fit: cover;
+        }
+        @media (max-width: 700px) {
+            .container {
+                padding: 1rem;
+            }
+            .profile-card {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Nagarjun R</h1>
+            <div class="title">Pre-final year Computer Science Engineer | YUCI Hiring Team | Game Dev Club | UiPath | Sri Sairam Engineering College</div>
+            <div class="location">Chennai, Tamil Nadu, India</div>
+        </header>
+
+        <section>
+            <div class="section-title">Professional Summary</div>
+            <div class="profile-card">
+                <!-- Optionally add a photo: 
+                <img src="YOUR_PHOTO_URL_HERE" class="profile-photo" alt="Nagarjun R Photo">
+                -->
+                <div>
+                    Computer Science Engineering student with a strong foundation in programming, problem-solving, and key areas like Data Structures, Algorithms, DBMS, OS, and Computer Networks.<br>
+                    Passionate about coding, academic projects, and hands-on learning. Committed to writing robust code, understanding complex systems, and continuously upgrading my technical skills.<br>
+                    Active in tech innovation, mentoring, and knowledge-sharing communities.
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-title">Education</div>
+            <ul>
+                <li><strong>Bachelor of Engineering (Computer Science)</strong>, <br> Sri Sairam Engineering College (2023–2027), Grade: 68.8%</li>
+                <li><strong>12th Grade (Computer Science)</strong>, <br> Kamaraj Matriculation Higher Secondary School (2021–2023), Grade: 82% <br>Leadership, Football (Zonal level)</li>
+            </ul>
+        </section>
+
+        <section>
+            <div class="section-title">Experience</div>
+            <ul>
+                <li>
+                    <strong>Intern, Atal Tinkering Lab (ATL) Program</strong>, SRI SAIRAM TECHNO INCUBATOR FOUNDATION, Chennai (Jun–Jul 2025)<br>
+                    Completed 30-day internship (App Development with Figma and MIT App Inventor). Mentored school students, collaborated in a team, and developed teaching and project-based skills.
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <div class="section-title">Featured Projects</div>
+            <div class="project">
+                <h3>Car Sales App UI (Figma)</h3>
+                <p>
+                    Designed the "NAGA CAR SALES" interface for an automotive e-commerce app. Includes a welcome page, contact form, category selection, document verification, and booking flow.<br>
+                    <a href="https://www.figma.com/proto/S5nI2gIMPvdjDBauNnnJ17/Untitled?node-id=0-1&t=6XY8lNRaHCYCpYQA-1" target="_blank">View Figma Prototype</a>
+                </p>
+            </div>
+            <div class="project">
+                <h3>Enhanced Technical Device for Autism-Affected Kids</h3>
+                <p>
+                    Developed a voice-assisted communication system combining speech-to-text and text-to-speech technology, with real-time tracking for caregivers—focusing on inclusivity, early intervention, and empowering neurodiverse children.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-title">Licenses & Certifications</div>
+            <ul class="cert-list">
+                <li>Distributed Systems, NPTEL (Sep 2025)</li>
+                <li>Cybersecurity Analyst, TCS (Forage) (Oct 2025)</li>
+                <li>Three additional certifications</li>
+            </ul>
+        </section>
+
+        <section>
+            <div class="section-title">Skills</div>
+            <ul class="skills-list">
+                <li>Cybersecurity Analysis</li>
+                <li>Data Structures & Algorithms</li>
+                <li>DBMS</li>
+                <li>Operating Systems</li>
+                <li>Computer Networks</li>
+                <li>App Development</li>
+                <li>UI/UX Design</li>
+                <li>MIT App Inventor</li>
+                <li>Figma</li>
+                <li>Speech-to-Text</li>
+                <li>Text-to-Speech</li>
+                <li>Project Management</li>
+                <li>Problem Solving</li>
+            </ul>
+        </section>
+
+        <section>
+            <div class="section-title">Languages</div>
+            <ul>
+                <li>English — Professional working proficiency</li>
+                <li>Tamil — Native / bilingual proficiency</li>
+            </ul>
+        </section>
+
+        <section>
+            <div class="section-title">Leadership & Memberships</div>
+            <ul>
+                <li>YUCI Hiring Team</li>
+                <li>Game Development Club Member</li>
+                <li>UiPath Member</li>
+                <li>Active at Sri Sairam Engineering College</li>
+            </ul>
+        </section>
+
+        <section>
+            <div class="section-title">Interests</div>
+            <ul>
+                <li>Sara Blakely (Founder, Spanx)</li>
+                <li>Yamini Rangan (CEO, HubSpot)</li>
+                <li>Google</li>
+                <li>Teachers Recruiter</li>
+            </ul>
+        </section>
+
+        <section>
+            <div class="section-title">Career Objectives</div>
+            <ul>
+                <li>Excel in software development, app development, and computer science fields</li>
+                <li>Contribute to innovative projects and assistive technologies</li>
+                <li>Leadership, mentorship, and community building</li>
+                <li>Promote continuous learning and technology innovation</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
